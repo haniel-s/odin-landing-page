@@ -1,0 +1,199 @@
+*{
+  color : white;
+}
+
+body{
+  display : flex;
+  flex-direction : column;
+  justify-content : space-between;
+  margin : 0;
+  background-color : white;
+}
+
+.header {
+  display : flex;
+  background : white;
+  justify-content : space-between;
+  align-items : center;
+  height : 200px;
+  padding : 0 150px;
+}
+
+.hero {
+  font-size : 60px;
+  color : black;
+  margin : 0;
+}
+
+.header img {
+  width : 150px;
+}
+
+.right-links{
+  padding : 0;
+  display : flex;
+  gap : 55px;
+  list-style-type: none;
+}
+
+.right-links a {
+  text-decoration : none;
+  color : black;
+  font-weight : bold;
+  font-size : 20px;
+}
+
+.content-1 {
+  display : flex;
+  flex-direction : row;
+  justify-content : space-between;
+  padding : 0 200px;
+  align-items : center;
+  height : 600px;
+  gap : 20px;
+  background-color : white;
+}
+
+.hero-description {
+  color : black;
+}
+
+.content-1 button {
+  padding : 5px 20px;
+  background-color : black;
+}
+.content-1 .order {
+  text-decoration : none;
+}
+
+.main-image {
+  width : 500px;
+}
+
+.hero-2{
+  display : flex;
+  justify-content : center;
+  font-size : 40px;
+  margin : 40px 0;
+}
+
+.information {
+  display : flex;
+  flex-direction : row;
+  justify-content : space-evenly;
+  gap : 30px;
+  padding : 0 100px;
+  margin-bottom : 40px;
+}
+
+.information-image {
+  object-fit: cover;
+  height : 200px;
+  width : 200px;
+  border-radius : 10px; 
+}
+
+.info {
+  display : flex;
+  flex-direction : column;
+  align-items : center;
+  width : auto;
+  gap : 15px;
+}
+
+h4.description {
+  font-size : 40px;
+  margin : 0;
+
+}
+
+.quote{
+  font-size : 50px;
+  display :flex;
+  justify-content : center;
+  align-items : center;
+  margin-bottom : 10px;
+}
+
+.author {
+  margin-top : 0px;
+  display : flex;
+  justify-content :flex-end;
+  padding : 20px;
+  font-size : 25px;
+}
+
+.content-3 {
+  padding : 0 200px;
+  background-color : dimgray;
+  height : 300px;
+  margin : 50px 0;
+  display : flex;
+  flex-direction : column;
+  justify-content:center;
+  background-image : url("landing-page/quote.png");
+  background-position : center;
+  background-size :contain;
+  background-repeat : no-repeat;
+}
+
+.content-4{
+  width : 800px;
+  margin : auto;
+  border: 1px  solid #000;
+  padding : 20px 100px;
+  display : flex;
+  align-items : center;
+  justify-content : space-between;
+  margin-bottom : 20px;
+  background-color :black;
+}
+.hero-3 {
+  font-size : 20px;
+  margin : 0px;
+}
+
+.description {
+  margin : 0;
+}
+
+.footer {
+  background: black;
+  display : flex;
+  justify-content : center;
+  align-items : center;
+  height : 72px;
+}
+
+.info {
+  border: 1px solid #000;
+  border-radius : 10px; 
+  padding : 20px;
+  text-align : center;
+}
+
+.content-2 {
+  width : 1600px;
+  margin : auto;
+  border-radius : 10px;
+  background-color : black;
+}
+
+.content-1 .right{
+  display : flex;
+  flex-direction : column;
+  gap : 5px;
+  align-items : center;
+}
+
+.content-1 .right a {
+  color : black;
+}
+
+
+.content-4 button {
+  padding : 5px 20px;
+  background-color : black;
+}
+
+
